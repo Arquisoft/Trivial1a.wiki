@@ -4,7 +4,7 @@ Todos
 
 ### Autor: Francisco J. Gil Gala - fjgilgala
 
-### Temas discutidos
+### Temas
 
  * Base de datos propuesta: MongoDb
  * Formatos para el código: UTF-8
