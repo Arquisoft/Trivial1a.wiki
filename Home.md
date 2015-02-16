@@ -1,5 +1,6 @@
 # Wiki del equipo 1a
 
 * [Acta del 12 de febrero 2015]()
+* [Acta del 16 de febrero 2015](https://github.com/Arquisoft/Trivial1a/wiki/Acta-16-de-febrero)
 
 
