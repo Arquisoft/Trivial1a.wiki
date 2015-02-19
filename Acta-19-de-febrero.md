@@ -15,6 +15,6 @@ Todos
 ###  Tareas pendientes para la siguiente reunión
 
  * Ampliar y mejorar la información del Documentación.
- *Ir preparando los esquemas para cuando se acabe el documento.
+ * Ir preparando los esquemas para cuando se acabe el documento.
 
 ### Notas adicionales
