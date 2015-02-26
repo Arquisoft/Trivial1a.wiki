@@ -3,4 +3,5 @@
 * [Acta del 12 de febrero 2015]()
 * [Acta del 16 de febrero 2015](https://github.com/Arquisoft/Trivial1a/wiki/Acta-16-de-febrero)
 * [Acta del 19 de febrero 2015](https://github.com/Arquisoft/Trivial1a/wiki/Acta-19-de-febrero)
+* [Acta del 26 de febrero 2015](https://github.com/Arquisoft/Trivial1a/wiki/Acta-26-de-Febrero)
 
