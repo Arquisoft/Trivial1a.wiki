@@ -16,5 +16,4 @@ Todos menos Andres
      - Escenarios, Requisitos y Atributos-> Isabel,Yenni,Fran
 
 - Pruebas -> Cofi,Alejandro
-     - Cucumber
-     - Historias de Usuario
+     
