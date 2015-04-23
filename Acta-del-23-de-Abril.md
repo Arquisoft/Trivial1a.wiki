@@ -20,5 +20,7 @@
 *    - Rober, Alejandro
 * .- Manual de sistema y de usuario
 *    - Alejandro , Cofi
+* .-Diagrama BPMN
+*    -Isabel
 
 El próximo lunes 27/4 se realizará una reunión para ver los progresos de cada parte
