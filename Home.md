@@ -10,3 +10,4 @@
 * [Acta del 9 de abril 2015](https://github.com/Arquisoft/Trivial1a/wiki/Acta-del-9-de-Abril)
 * [Acta del 14 de abril de 2015](https://github.com/Arquisoft/Trivial1a/wiki/Acta-del-14-de-abril-de-2015)
 * [Acta del 23 de abril de 2015](https://github.com/Arquisoft/Trivial1a/wiki/Acta-del-23-de-Abril)
+* [Acta del 7 de Mayo de 2015](https://github.com/Arquisoft/Trivial1a/wiki/Acta-del-7-de-Mayo)
